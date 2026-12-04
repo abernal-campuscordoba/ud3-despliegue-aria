@@ -57,3 +57,5 @@ Qué hace el pipeline actual (ci.yml): Realiza Integración Continua (CI) y Dist
 Por qué: Porque los jobs compilan, prueban y suben el artefacto (o imprimen un mensaje de validación), pero no despliegan automáticamente el artefacto/servicio en un servidor destino (como Tomcat o un servidor de producción).
 
 Qué habría que añadir para pasar a implementación continua (Continuous Deployment): Un job de despliegue posterior a entrega (con credenciales/secretos de despliegue y needs: [entrega]) que copie el artefacto o actualice el código en el servidor destino y reinicie/recargue el servicio (por ejemplo, desplegando el WAR en Tomcat o actualizando y reiniciando pedidos-node con PM2), idealmente con validaciones/pruebas post-despliegue.
+
+Fin.

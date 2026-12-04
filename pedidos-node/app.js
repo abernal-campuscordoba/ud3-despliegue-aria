@@ -32,3 +32,8 @@ app.use((req, res) => {
  res.status(404).json({ error: "Ruta no encontrada" });
 });
 module.exports = app;
+
+app.use((err, req, res, next) => {
+  const status = err.status || (err.message === 'Producto desconocido' ? 400 : 500);
+  res.status(status).json({ error: err.message || 'Error interno del servidor' });
+});
